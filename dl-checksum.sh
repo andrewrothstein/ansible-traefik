@@ -67,6 +67,7 @@ dl_v2_ver() {
     printf "  # %s\n" $rchecksums
     printf "  %s:\n" $ver
     dl_v2 $ver $lchecksums darwin amd64 tar.gz
+    dl_v2 $ver $lchecksums darwin arm64 tar.gz
     dl_v2 $ver $lchecksums freebsd 386 tar.gz
     dl_v2 $ver $lchecksums freebsd amd64 tar.gz
     dl_v2 $ver $lchecksums linux 386 tar.gz
@@ -94,4 +95,4 @@ dl_ver() {
     dl_v${eff_major_ver}_ver $ver
 }
 
-dl_ver 3 3 5
+dl_ver 3 8 3
